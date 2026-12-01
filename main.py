@@ -6,7 +6,7 @@ Stdlib only, no network, deterministic: the line is a literal.
 
 import os
 
-LINE = "Draft line, replaced before submit."
+LINE = "Pisces: your lucky number is 1 this week: the one person who knows how billing works just bought a secondhand paraglider."
 
 
 def main() -> None:
