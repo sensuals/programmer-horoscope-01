@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/sensuals/programmer-horoscope-01/rank.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7)
 [![reward](https://make.fun/badge/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/sensuals/programmer-horoscope-01/reward.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7)
 
-A Python program that writes one funny programmer horoscope to /output/entry.txt: "Pisces: your lucky number is 1 this week: the one person who knows how billing works just bought a secondhand paraglider."
+A Python program that writes one funny programmer horoscope to /output/entry.txt: "Pisces: your lucky number is 1 this week: the one person who knows how billing works has just bought a secondhand paraglider and told nobody the password."
 
 ## Run it
 
